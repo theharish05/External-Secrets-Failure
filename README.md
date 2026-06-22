@@ -4,7 +4,7 @@ This directory contains the root cause analysis, simulation artifacts, and resol
 
 ---
 
-## 🛠️ System Architecture Diagram
+##  System Architecture Diagram
 
 
 
@@ -25,7 +25,7 @@ During investigation, three simultaneous defects were identified across the pipe
 
 ---
 
-## 🛠️ Step-by-Step Resolution Sequence
+##  Step-by-Step Resolution Sequence
 
 ### Step 1: Establish the Identity Bridge (IRSA)
 We used `eksctl` to provision a secure **IAM Role for Service Accounts (IRSA)**. This links the Kubernetes `valid-operator-sa` directly to an AWS IAM Role with a cryptographic OIDC trust handshake:

@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: secret-test-pod
+  namespace: default
+  labels:
+    app: secret-test
+spec:
+  containers:
+    - name: test-app
+      image: 823729324830.dkr.ecr.us-east-1.amazonaws.com/secret-test-app:latest
+      imagePullPolicy: Always
+      env:
+        - name: DB_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: my-k8s-db-secret
+              key: DB_PASSWORD
